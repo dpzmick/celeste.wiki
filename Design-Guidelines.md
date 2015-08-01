@@ -3,5 +3,9 @@
 * Any interaction involving any entity with an ID must include the ID of the entity
 * Always use dependency injection
 
+## Model Entities
 * any model entity accessor should return its value immediately, with a return statement
 * any model action should return a promise
+
+## Roles
+* the constructor should take a single argument, the model
